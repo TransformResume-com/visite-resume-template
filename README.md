@@ -10,6 +10,14 @@
 
 A formal A4 CV for medical residents and doctors in training, set in a classic serif with a clean sans for dates. It leads with education and clinical posts, shows a rotations table with weeks per specialty, and has room for board exams and licences, publications and presentations. Single column, dark chestnut headings over a thin rule, no photo, and it prints well in black and white.
 
+## Who this is for
+
+A formal A4 CV for medical residents and doctors in training, set in a classic serif with a clean sans for dates.
+
+## Keywords
+
+Visite resume template, Visite resume, A4 resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
