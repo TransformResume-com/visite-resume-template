@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/visite-resume-template?ref=github)
 
-![Visite Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28ae9-68bc-7128-b46d-526ecd384d61/1797657161995.webp)
+![Visite Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a28ae9-68bc-7128-b46d-526ecd384d61/1798798728931.webp)
 
 [Download the sample PDF](visite-resume-template.pdf)
 
